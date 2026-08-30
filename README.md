@@ -1,6 +1,6 @@
 # B-Zone Manager
 
-Utilitarul oficial pentru jucătorii [B-Zone](https://b-zone.ro): curăță cache-ul
+Utilitarul oficial pentru jucătorii [B-Zone](https://gta5.ro): curăță cache-ul
 FiveM și aplică setările grafice recomandate de server, dintr-un singur click.
 
 ## Descărcare
